@@ -1,3 +1,4 @@
+# Knoah Kenji D. Padilla
 class SongDetails:
     def __str__(self):
         return f"{self.title} - {self.artist}"
