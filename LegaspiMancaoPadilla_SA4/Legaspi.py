@@ -1,3 +1,4 @@
+# Daniel Legaspi
 from Padilla import SongDetails
 
 class Playlist:
